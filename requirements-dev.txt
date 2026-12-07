@@ -47,7 +47,7 @@ coverage==7.17.5
     # via
     #   mutmut
     #   pytest-cov
-cryptography==50.0.2
+cryptography==51.0.0
     # via pyjwt
 distlib==0.4.4
     # via virtualenv
