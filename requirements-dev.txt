@@ -43,7 +43,7 @@ click==8.5.1
     #   mutmut
     #   pip-tools
     #   uvicorn
-coverage==7.17.5
+coverage==7.18.0
     # via
     #   mutmut
     #   pytest-cov
@@ -51,7 +51,7 @@ cryptography==50.0.2
     # via pyjwt
 distlib==0.4.4
     # via virtualenv
-filelock==4.3.1
+filelock==4.3.2
     # via
     #   python-discovery
     #   virtualenv
@@ -64,17 +64,17 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.2
+httpcore2==2.17.1
     # via httpx2
 httpx==0.29.0
     # via algony-mymcp
-httpx2==2.16.2
+httpx2==2.17.1
     # via mcp
-hypothesis==6.170.17
+hypothesis==6.170.28
     # via algony-mymcp (pyproject.toml)
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx
@@ -105,7 +105,7 @@ mdit-py-plugins==0.7.0
     # via textual
 mdurl==0.1.2
     # via markdown-it-py
-mutmut==3.8.1
+mutmut==3.10.0
     # via algony-mymcp (pyproject.toml)
 mypy==2.4.1
     # via algony-mymcp (pyproject.toml)
@@ -181,7 +181,7 @@ pathspec==1.1.1
     # via mypy
 pip-tools==7.7.0
     # via algony-mymcp (pyproject.toml)
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   textual
     #   virtualenv
@@ -208,7 +208,7 @@ pydantic==2.14.4
     #   pydantic-settings
 pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
     # via algony-mymcp
 pygments==2.21.0
     # via
@@ -240,7 +240,7 @@ pytest-randomly==5.1.0
     # via algony-mymcp (pyproject.toml)
 pytest-timeout==2.4.0
     # via algony-mymcp (pyproject.toml)
-python-discovery==1.9.7
+python-discovery==1.9.9
     # via virtualenv
 python-dotenv==1.2.4
     # via pydantic-settings
@@ -309,9 +309,9 @@ typing-inspection==0.4.5
     #   pydantic-settings
 urllib3==2.8.0
     # via requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via mcp
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
